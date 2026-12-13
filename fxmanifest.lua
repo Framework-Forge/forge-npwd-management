@@ -4,7 +4,7 @@ game 'gta5'
 name 'forge-npwd-management'
 author 'ForgeBox - PierreMoraes'
 description 'Boss & Management App for Forge NPWD Phone'
-version '1.0.2'
+version '1.0.3'
 
 shared_scripts {
     '@ox_lib/init.lua',
